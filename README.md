@@ -25,6 +25,21 @@ The remaining implementation and report files are listed in [Repository Contents
 
 ## Build and Run
 
+The supported build entry point is CMake:
+
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel
+ctest --test-dir build --output-on-failure
+```
+
+Equivalent Make commands are available:
+
+```bash
+make build
+make test
+```
+
 Requires a C++17 compiler. OpenMP is used by the supplied implementations.
 
 ### Main Haar / SO(3) benchmark
